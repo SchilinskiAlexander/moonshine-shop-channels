@@ -6,6 +6,8 @@ Release and catalog per sales channel for [moonshine-shop](https://github.com/Sc
 
 The channels themselves (routes, cart, net/gross prices) are provided by moonshine-shop via `moonshine-shop.channels`; this package adds release, preview and product assignment.
 
+![moonshine-shop-channels: Screenshot 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-shop-channels/main/docs/images/shop-channels.png)
+
 ## Features
 
 - **Status per channel:** Draft → Preview → Live. Allowed are Draft → Preview, Draft or Preview → Live and Live → Preview (withdrawing the release). Every change is logged with admin and time.

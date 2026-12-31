@@ -6,6 +6,8 @@ Freigabe und Katalog je Verkaufskanal für [moonshine-shop](https://github.com/S
 
 Die Kanäle selbst (Routen, Warenkorb, Preise netto/brutto) stellt moonshine-shop über `moonshine-shop.channels` bereit; dieses Paket ergänzt Freigabe, Vorschau und Produktzuordnung.
 
+![moonshine-shop-channels: Bildschirmfoto 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-shop-channels/main/docs/images/shop-channels.png)
+
 ## Funktionen
 
 - **Status je Kanal:** Entwurf → Vorschau → Live. Erlaubt sind Entwurf → Vorschau, Entwurf oder Vorschau → Live und Live → Vorschau (Freigabe zurücknehmen). Jeder Wechsel wird mit Admin und Zeitpunkt protokolliert.
