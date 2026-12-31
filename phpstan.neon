@@ -1,0 +1,19 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: 6
+    paths:
+        - src
+        - config
+        - database
+    ignoreErrors:
+        # Plugin-Config liegt in config/ des Pakets, Larastan prüft gegen das Testbench-Verzeichnis.
+        -
+            identifier: larastan.noEnvCallsOutsideOfConfig
+            path: config/*
+            reportUnmatched: false
+        # Views mit Paket-Namespace (moonshine-shop-channels::…) kennt Larastan im Plugin-Kontext nicht.
+        -
+            message: '#expects view-string\|null, string given#'
+            reportUnmatched: false
